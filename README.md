@@ -3,7 +3,7 @@
   <img
     src="assets/istockphoto-687099918-612x612.jpg"
     alt="RailTrack Inspector Cover"
-    width="100%"
+    width="50%"
   />
 </p>
 
