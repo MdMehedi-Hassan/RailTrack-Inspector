@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/railtrack-inspector-banner.png"
+  <img src="assets/[railtrack-inspector-banner.png](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfiziSuFdaj-qTwJSaz8bDy3U_vYgCkdlZ0XCYiXf4ep4Bk9BIWRKQH6k&s=10)"
        alt="RailTrack Inspector Project Banner"
        width="100%">
 </p>
@@ -9,11 +9,8 @@
 </h1>
 
 <p align="center">
-  An Explainable Deep Learning-Driven Web Application
-  to Detect Rail Track Defects with Location
+  RailTrack Inspector: An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
 </p>
-
-# RailTrack Inspector: An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
 
 ## Abstract
 
