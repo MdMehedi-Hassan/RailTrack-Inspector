@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="assets/istockphoto-687099918-612x612.jpg"
+    src="assets/rail.jpg"
     alt="RailTrack Inspector Cover"
     width="50%"
   />
