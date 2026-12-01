@@ -70,6 +70,21 @@ Railways constitute a critical component of global transportation, yet existing 
 
 ---
 
+## Primary Dataset Description
+
+| Locations                    | Total Images  | Number of Non-Defect Images | Number of Defect Images |
+| ---------------------------- | ------------- | --------------------------- | ----------------------- |
+| Kalidaha Railway Station     | 340           | 330                         | 10                      |
+| Feni Railway Station         | 330           | 240                         | 90                      |
+| Fatehpur Rail Crossing area  | 290           | 233                         | 57                      |
+| Chittagong Railway Station   | 175           | 175                         | 0                       |
+| Sholoshohor Railway Station  | 260           | 260                         | 0                       |
+| Pahartali Railway Station    | 165           | 0                           | 165                     |
+| Jhautala Railway Station     | 240           | 142                         | 98                      |
+| All Images of the locations  | 1,800         | 1,320                       | 420                     |
+
+---
+
 ## Performance Comparison of Detection Models
 
 A comparative performance analysis was conducted to evaluate the effectiveness of different object detection models for rail track defect detection. The models were assessed using standard evaluation metrics, including Accuracy, Precision, Recall, and F1-score.
