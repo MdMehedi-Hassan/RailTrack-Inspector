@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="assets/Tain.jfif"
+    src="assets/Train.jfif"
     alt="RailTrack Inspector Cover"
     width="100%"
   />
