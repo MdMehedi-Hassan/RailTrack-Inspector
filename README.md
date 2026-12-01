@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/[railtrack-inspector-banner.png](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfiziSuFdaj-qTwJSaz8bDy3U_vYgCkdlZ0XCYiXf4ep4Bk9BIWRKQH6k&s=10)"
+  <img src=<img width="612" height="412" alt="istockphoto-687099918-612x612" src="https://github.com/user-attachments/assets/d22c3be6-10c0-4aa1-a44d-851035c825c8" />
+
        alt="RailTrack Inspector Project Banner"
        width="100%">
 </p>
