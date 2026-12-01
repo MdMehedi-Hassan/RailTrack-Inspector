@@ -1,3 +1,18 @@
+<p align="center">
+  <img src="assets/railtrack-inspector-banner.png"
+       alt="RailTrack Inspector Project Banner"
+       width="100%">
+</p>
+
+<h1 align="center">
+  RailTrack Inspector
+</h1>
+
+<p align="center">
+  An Explainable Deep Learning-Driven Web Application
+  to Detect Rail Track Defects with Location
+</p>
+
 # RailTrack Inspector: An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
 
 ## Abstract
