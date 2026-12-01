@@ -14,6 +14,19 @@ Railways constitute a critical component of global transportation, yet existing 
 
 ---
 
+## Methodology
+
+<img width="1855" height="601" alt="2" src="https://github.com/user-attachments/assets/2d02687c-6776-4feb-a7e6-7fb36c8363bf" />
+Workflow diagram of our proposed methodology.
+
+<img width="1033" height="275" alt="4" src="https://github.com/user-attachments/assets/75ad394a-160a-4edd-bebd-440f13e1b4ce" />
+Process flow diagram of traditional inspection.
+
+<img width="1033" height="275" alt="5" src="https://github.com/user-attachments/assets/f36e3367-7d1e-4e9d-ac83-a39dbccecee7" />
+Process flow diagram of our proposed solution
+
+---
+
 ## Dataset Description
 
 | Dataset Name                 | Description                                                   | Number of Samples | Image Resolution | Format       |
