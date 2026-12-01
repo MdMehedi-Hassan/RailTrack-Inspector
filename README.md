@@ -3,14 +3,14 @@
   <img
     src="assets/rail.jpg"
     alt="RailTrack Inspector Cover"
-    width="50%"
+    width="100%"
   />
 </p>
 
 <h1 align="center">RailTrack Inspector</h1>
 
 <p align="center">
-  RailTrack Inspector: An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
+  An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
 </p>
 
 ## Abstract
