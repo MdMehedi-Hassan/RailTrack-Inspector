@@ -1,13 +1,13 @@
-<p align="center">
-  <img src=<img width="612" height="412" alt="istockphoto-687099918-612x612" src="https://github.com/user-attachments/assets/d22c3be6-10c0-4aa1-a44d-851035c825c8" />
 
-       alt="RailTrack Inspector Project Banner"
-       width="100%">
+<p align="center">
+  <img
+    src="assets/istockphoto-687099918-612x612.jpg"
+    alt="RailTrack Inspector Cover"
+    width="100%"
+  />
 </p>
 
-<h1 align="center">
-  RailTrack Inspector
-</h1>
+<h1 align="center">RailTrack Inspector</h1>
 
 <p align="center">
   RailTrack Inspector: An Explainable Deep Learning Driven Web Application to Detect Rail Track Defects with Location 
