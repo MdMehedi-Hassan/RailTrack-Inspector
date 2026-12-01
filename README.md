@@ -16,16 +16,27 @@ Railways constitute a critical component of global transportation, yet existing 
 
 ## Methodology
 
-<img width="1855" height="601" alt="2" src="https://github.com/user-attachments/assets/2d02687c-6776-4feb-a7e6-7fb36c8363bf" />
-Workflow diagram of our proposed methodology.
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/2d02687c-6776-4feb-a7e6-7fb36c8363bf" width="85%" alt="Overall workflow of the proposed RailTrack Inspector methodology" />
 
+  **Figure 1.** Overall workflow of the proposed RailTrack Inspector methodology.
+</div>
 
-<img width="1033" height="275" alt="4" src="https://github.com/user-attachments/assets/75ad394a-160a-4edd-bebd-440f13e1b4ce" />
-Process flow diagram of traditional inspection.
+<br>
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/75ad394a-160a-4edd-bebd-440f13e1b4ce" width="85%" alt="Workflow of the traditional railway track inspection process" />
 
-<img width="1033" height="275" alt="5" src="https://github.com/user-attachments/assets/f36e3367-7d1e-4e9d-ac83-a39dbccecee7" />
-Process flow diagram of our proposed solution
+  **Figure 2.** Workflow of the traditional railway track inspection process.
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f36e3367-7d1e-4e9d-ac83-a39dbccecee7" width="85%" alt="Workflow of the proposed automated railway track inspection system" />
+
+  **Figure 3.** Workflow of the proposed automated railway track inspection system.
+</div>
 
 ---
 
